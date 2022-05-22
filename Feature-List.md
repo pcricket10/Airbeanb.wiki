@@ -1,7 +1,8 @@
 # MVP Features
+Create, Read, Update, Destroy Posts/Listings
 
-Posts
-Reviews
+Create, Read, Update, Destroy Reviews on individual posts
+
 
 # Bonus Features
 
